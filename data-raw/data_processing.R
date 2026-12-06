@@ -25,6 +25,20 @@ data_in <- readr::read_csv("data-raw/flood response waterpoint rehabilitation an
 data_in <- data_in %>%
   filter(!is.na(latitude))
 
+# Data protection ---------------------------------------------------------------
+# The raw file in this repository is the reduced one: it was reduced before it
+# was added, and the values before the reduction are not kept here.
+# - latitude and longitude are rounded to two decimal places (about one
+#   kilometre). The rounding is repeated here so that the rule is part of the
+#   processing.
+# - Names of private persons in water_point_name and broken_parts_comments were
+#   replaced by neutral labels in the raw file.
+data_in <- data_in %>%
+  mutate(
+    latitude = round(latitude, 2),
+    longitude = round(longitude, 2)
+  )
+
 # Convert date columns to Date class
 # These dates are in DD/MM/YYYY format
 data_in <- data_in %>%

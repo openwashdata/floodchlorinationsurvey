@@ -1,15 +1,15 @@
-# --------------------------------------------
-# CITATION file created with {cffr} R package
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
 # See also: https://docs.ropensci.org/cffr/
-# --------------------------------------------
+# ------------------------------------------------
  
 cff-version: 1.2.0
 message: 'To cite package "floodchlorinationsurvey" in publications use:'
-type: software
+type: dataset
 license: CC-BY-4.0
 title: 'floodchlorinationsurvey: USAID Flood Response Rehabilitation and Chlorination
   Survey'
-version: 0.1.0
+version: 0.1.1
 doi: 10.5281/zenodo.15846578
 abstract: This R package provides tools for analyzing and visualizing data from the
   USAID Flood Response Rehabilitation and Chlorination Survey conducted in Mulanje,
@@ -23,7 +23,7 @@ authors:
   orcid: https://orcid.org/0000-0003-3197-6244
 repository-code: https://github.com/openwashdata/floodchlorinationsurvey
 url: https://github.com/openwashdata/floodchlorinationsurvey
-date-released: '2025-07-01'
+date-released: '2026-12-06'
 contact:
 - family-names: Mhango
   given-names: Emmanuel

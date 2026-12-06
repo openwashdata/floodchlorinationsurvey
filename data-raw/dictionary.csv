@@ -1,8 +1,8 @@
 directory,file_name,variable_name,variable_type,description
 data/,floodchlorinationsurvey.rda,submitted_on,character,Date when the data was submitted
-data/,floodchlorinationsurvey.rda,water_point_name,character,Name of the water point
-data/,floodchlorinationsurvey.rda,latitude,numeric,Latitude coordinate of the water point
-data/,floodchlorinationsurvey.rda,longitude,numeric,Longitude coordinate of the water point
+data/,floodchlorinationsurvey.rda,water_point_name,character,Name of the water point. Names that read as the name of a private person are replaced by a neutral label
+data/,floodchlorinationsurvey.rda,latitude,numeric,Latitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)
+data/,floodchlorinationsurvey.rda,longitude,numeric,Longitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)
 data/,floodchlorinationsurvey.rda,chlorination_rehab_date,character,Date chlorination or rehabilitation was conducted
 data/,floodchlorinationsurvey.rda,community_mobilised,character,Indicates whether the community was mobilized for support
 data/,floodchlorinationsurvey.rda,functional_status_before,character,Functional status of the water point before intervention
@@ -35,7 +35,7 @@ data/,floodchlorinationsurvey.rda,rating_steel_cone,character,Condition rating o
 data/,floodchlorinationsurvey.rda,rating_top_sleeve,character,Condition rating of the top sleeve
 data/,floodchlorinationsurvey.rda,rod_count,numeric,Number of rods in the borehole
 data/,floodchlorinationsurvey.rda,broken_parts_fished_out,character,Indicates whether broken parts were retrieved from the borehole
-data/,floodchlorinationsurvey.rda,broken_parts_comments,character,Comments on the broken parts retrieved
+data/,floodchlorinationsurvey.rda,broken_parts_comments,character,Comments on the broken parts retrieved. References to private persons are replaced by neutral wording
 data/,floodchlorinationsurvey.rda,silt_observed,character,Presence of silt on parts (Yes/No)
 data/,floodchlorinationsurvey.rda,corrosion_observed,character,Presence of corrosion on parts (Yes/No)
 data/,floodchlorinationsurvey.rda,slime_observed,character,Presence of slime buildup on parts (Yes/No)

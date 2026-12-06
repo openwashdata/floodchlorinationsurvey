@@ -1,0 +1,29 @@
+{
+  "title": "USAID Flood Response Rehabilitation and Chlorination Survey",
+  "description": "<p>This R package provides tools for analyzing and visualizing data from the USAID Flood Response Rehabilitation and Chlorination Survey conducted in Mulanje, Malawi (2019–2020). It includes functions to assess handpump component replacements, evaluate changes in functionality before and after rehabilitation, and identify common repair trends using mWater-collected data.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/floodchlorinationsurvey/\">https://openwashdata.github.io/floodchlorinationsurvey/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "version": "0.1.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/floodchlorinationsurvey",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/floodchlorinationsurvey/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

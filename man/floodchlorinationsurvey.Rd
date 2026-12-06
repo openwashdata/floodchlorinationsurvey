@@ -8,9 +8,9 @@
 A tibble with 328 rows and 118 variables
 \describe{
 \item{submitted_on}{Date when the data was submitted}
-\item{water_point_name}{Name of the water point}
-\item{latitude}{Latitude coordinate of the water point}
-\item{longitude}{Longitude coordinate of the water point}
+\item{water_point_name}{Name of the water point. Names that read as the name of a private person are replaced by a neutral label}
+\item{latitude}{Latitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)}
+\item{longitude}{Longitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)}
 \item{chlorination_rehab_date}{Date chlorination or rehabilitation was conducted}
 \item{community_mobilised}{Indicates whether the community was mobilized for support}
 \item{functional_status_before}{Functional status of the water point before intervention}
@@ -43,7 +43,7 @@ A tibble with 328 rows and 118 variables
 \item{rating_top_sleeve}{Condition rating of the top sleeve}
 \item{rod_count}{Number of rods in the borehole}
 \item{broken_parts_fished_out}{Indicates whether broken parts were retrieved from the borehole}
-\item{broken_parts_comments}{Comments on the broken parts retrieved}
+\item{broken_parts_comments}{Comments on the broken parts retrieved. References to private persons are replaced by neutral wording}
 \item{silt_observed}{Presence of silt on parts (Yes/No)}
 \item{corrosion_observed}{Presence of corrosion on parts (Yes/No)}
 \item{slime_observed}{Presence of slime buildup on parts (Yes/No)}

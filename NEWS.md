@@ -1,3 +1,12 @@
+# floodchlorinationsurvey 0.1.1
+
+## Data protection
+
+* `latitude` and `longitude` are rounded to two decimal places (about one kilometre). Earlier versions held the position of each water point at a precision of about one metre.
+* `water_point_name`: seven water points (eight rows) whose name read as the name of a private person now carry a neutral label. Names of villages, schools and other institutions are unchanged.
+* `broken_parts_comments`: three comments that referred to private persons are reworded.
+* The raw file in `data-raw/` is the reduced one. The number of rows (328) and of variables (118) is unchanged.
+
 # floodchlorinationsurvey 0.1.0
 
 ## New Features
