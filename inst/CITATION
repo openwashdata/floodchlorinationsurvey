@@ -10,4 +10,5 @@ bibentry(bibtype = "Misc",
          doi = "10.5281/zenodo.15846578",
          url = "https://github.com/openwashdata/floodchlorinationsurvey",
          abstract = "This R package provides tools for analyzing and visualizing data from the USAID Flood Response Rehabilitation and Chlorination Survey conducted in Mulanje, Malawi (2019–2020). It includes functions to assess handpump component replacements, evaluate changes in functionality before and after rehabilitation, and identify common repair trends using mWater-collected data.",
+         keywords = "open data,washdata,flood response,handpumps,rehabilitation,chlorination,Mulanje,Malawi",
          version = "0.1.1")

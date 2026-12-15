@@ -7,13 +7,14 @@
   "name": "USAID Flood Response Rehabilitation and Chlorination Survey",
   "alternateName": "floodchlorinationsurvey",
   "description": "This R package provides tools for analyzing and visualizing data from the USAID Flood Response Rehabilitation and Chlorination Survey conducted in Mulanje, Malawi (2019–2020). It includes functions to assess handpump component replacements, evaluate changes in functionality before and after rehabilitation, and identify common repair trends using mWater-collected data.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "url": "https://github.com/openwashdata/floodchlorinationsurvey",
   "sameAs": "https://doi.org/10.5281/zenodo.15846578",
   "identifier": "10.5281/zenodo.15846578",
-  "datePublished": "2025-07-01",
+  "datePublished": "2026-12-06",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "isAccessibleForFree": true,
+  "keywords": ["open data", "washdata", "flood response", "handpumps", "rehabilitation", "chlorination", "Mulanje", "Malawi"],
   "creator": [
     {
       "@type": "Person",
@@ -34,13 +35,33 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "openwashdata",
     "url": "https://openwashdata.org/pages/gallery/data/"
   },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Mulanje District, Malawi"
+  },
+  "temporalCoverage": "2019-06-10/2020-06-15",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -50,17 +71,17 @@
     {
       "@type": "PropertyValue",
       "name": "water_point_name",
-      "description": "Name of the water point"
+      "description": "Name of the water point. Names that read as the name of a private person are replaced by a neutral label"
     },
     {
       "@type": "PropertyValue",
       "name": "latitude",
-      "description": "Latitude coordinate of the water point"
+      "description": "Latitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)"
     },
     {
       "@type": "PropertyValue",
       "name": "longitude",
-      "description": "Longitude coordinate of the water point"
+      "description": "Longitude of the water point in decimal degrees, rounded to two decimal places (about one kilometre)"
     },
     {
       "@type": "PropertyValue",
@@ -225,7 +246,7 @@
     {
       "@type": "PropertyValue",
       "name": "broken_parts_comments",
-      "description": "Comments on the broken parts retrieved"
+      "description": "Comments on the broken parts retrieved. References to private persons are replaced by neutral wording"
     },
     {
       "@type": "PropertyValue",
